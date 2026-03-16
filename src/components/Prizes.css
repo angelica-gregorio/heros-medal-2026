@@ -1,0 +1,60 @@
+.podium-outer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.podium-block {
+  text-align: center;
+  flex: 1;
+  max-width: 260px;
+  min-width: 160px;
+}
+
+.trophy-wrap {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.podium-place {
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  color: var(--muted);
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+}
+
+.podium-amount {
+  font-family: var(--font-pixel);
+  font-size: clamp(14px, 2.5vw, 24px);
+  text-shadow: 2px 2px 0 rgba(0,0,0,0.5);
+  margin-bottom: 0.5rem;
+}
+
+.podium-bar {
+  border: 3px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: height 0.6s ease;
+}
+
+.podium-rank {
+  font-family: var(--font-pixel);
+  font-size: 36px;
+  opacity: 0.12;
+  color: var(--white);
+}
+
+@media (max-width: 600px) {
+  .podium-outer    { flex-direction: column; align-items: center; }
+  .podium-block    { width: 100%; max-width: 300px; }
+  .podium-bar      { height: 48px !important; }
+}

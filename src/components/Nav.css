@@ -1,0 +1,119 @@
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 58px;
+  background: rgba(8,8,15,0.96);
+  border-bottom: 3px solid var(--gold-dim);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  backdrop-filter: blur(6px);
+}
+
+.nav-logo {
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  color: var(--gold);
+  text-shadow: 2px 2px 0 var(--red-dark);
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  color: var(--muted);
+  text-decoration: none;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: color 0.15s;
+  padding: 4px 0;
+}
+
+.nav-links a:hover,
+.nav-links a.active { color: var(--gold); }
+
+.nav-hud {
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  color: var(--muted);
+  text-align: right;
+  line-height: 1.8;
+}
+
+.hud-score { color: var(--gold); }
+
+.hud-lives {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: flex-end;
+}
+
+.lives-row { display: inline-flex; gap: 4px; align-items: center; }
+
+.heart {
+  width: 10px; height: 10px;
+  background: var(--red-bright);
+  position: relative;
+  transform: rotate(-45deg);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.heart::before,
+.heart::after {
+  content: '';
+  position: absolute;
+  width: 10px; height: 10px;
+  background: var(--red-bright);
+  border-radius: 50%;
+}
+
+.heart::before { top: -5px; left: 0; }
+.heart::after  { left: 5px; top: 0; }
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 22px; height: 3px;
+  background: var(--gold);
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.nav-toggle.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 58px; left: 0; right: 0;
+    flex-direction: column;
+    background: rgba(8,8,15,0.98);
+    padding: 1rem 2rem;
+    border-bottom: 2px solid var(--gold-dim);
+    gap: 1rem;
+  }
+  .nav-links.open { display: flex; }
+  .nav-toggle     { display: flex; }
+  .nav-hud        { display: none; }
+}

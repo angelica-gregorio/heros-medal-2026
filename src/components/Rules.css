@@ -1,0 +1,71 @@
+.rules-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.rule-group {
+  background: var(--panel);
+  border: 2px solid var(--gold-dim);
+  padding: 1.5rem;
+  box-shadow: 4px 4px 0 rgba(180,130,30,0.15);
+  transition: border-color 0.15s;
+}
+
+.rule-group:hover { border-color: var(--gold); }
+
+.rule-group-title {
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  color: var(--gold);
+  margin-bottom: 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid rgba(245,200,66,0.2);
+  letter-spacing: 1px;
+}
+
+.rule-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.rule-list li {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+  padding-left: 1.4rem;
+  position: relative;
+  line-height: 1.4;
+}
+
+/* allowed — gold diamond bullet */
+.rule-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px; height: 6px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+/* not allowed — red X bullet */
+.rule-list li.no { color: rgba(154,152,128,0.65); }
+
+.rule-list li.no::before {
+  background: var(--red);
+  clip-path: polygon(
+    20% 0%, 0% 20%, 30% 50%, 0% 80%,
+    20% 100%, 50% 70%, 80% 100%, 100% 80%,
+    70% 50%, 100% 20%, 80% 0%, 50% 30%
+  );
+  border-radius: 0;
+  width: 8px; height: 8px;
+  top: 0.45em;
+}
+
+@media (max-width: 768px) {
+  .rules-grid { grid-template-columns: 1fr; }
+}

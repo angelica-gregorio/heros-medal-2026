@@ -1,0 +1,111 @@
+.criteria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.criteria-card {
+  background: var(--panel);
+  border: 2px solid var(--gold-dim);
+  padding: 1.5rem;
+  box-shadow: 4px 4px 0 rgba(180,130,30,0.15);
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.criteria-card:hover {
+  border-color: var(--gold);
+  transform: translate(-2px,-2px);
+}
+
+.criteria-watermark {
+  position: absolute;
+  right: -6px; bottom: -14px;
+  font-family: var(--font-pixel);
+  font-size: 52px;
+  color: rgba(245,200,66,0.05);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.criteria-pct {
+  font-family: var(--font-pixel);
+  font-size: 30px;
+  color: var(--gold);
+  text-shadow: 2px 2px 0 var(--gold-dark);
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.criteria-name {
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  color: var(--red);
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.criteria-desc {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Presentation table */
+.pres-table {
+  max-width: 680px;
+  margin: 2.5rem auto 0;
+  background: var(--panel);
+  border: 2px solid var(--gold-dim);
+  box-shadow: 4px 4px 0 rgba(180,130,30,0.15);
+  overflow: hidden;
+}
+
+.pres-table-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--gold-dim);
+}
+
+.pres-table-head div {
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  color: var(--black);
+  padding: 10px 16px;
+  letter-spacing: 1px;
+}
+
+.pres-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid rgba(245,200,66,0.15);
+}
+
+.pres-row div {
+  padding: 12px 16px;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.pres-row div:first-child { color: var(--white); }
+
+.pres-row.highlight div:last-child {
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  color: var(--red);
+}
+
+.pres-total {
+  padding: 10px 16px;
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  color: var(--gold);
+  letter-spacing: 1px;
+  text-align: center;
+  border-top: 2px solid var(--gold-dim);
+}

@@ -1,0 +1,63 @@
+.contact-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.contact-card {
+  background: var(--panel);
+  border: 2px solid var(--gold-dim);
+  padding: 1.75rem 2rem;
+  min-width: 240px;
+  text-align: center;
+  box-shadow: 4px 4px 0 rgba(180,130,30,0.15);
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.contact-card:hover {
+  border-color: var(--gold);
+  transform: translate(-2px,-2px);
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-role {
+  font-family: var(--font-pixel);
+  font-size: 6px;
+  color: var(--red);
+  letter-spacing: 1px;
+  margin-bottom: 0.4rem;
+  display: block;
+  text-transform: uppercase;
+}
+
+.contact-name {
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.contact-info {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.contact-info a {
+  color: var(--gold-dim);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.contact-info a:hover { color: var(--gold); }

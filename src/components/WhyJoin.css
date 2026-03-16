@@ -1,0 +1,99 @@
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card {
+  background: var(--panel);
+  border: 2px solid var(--gold-dim);
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  box-shadow: 4px 4px 0 rgba(180,130,30,0.2);
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+
+.feature-card:hover {
+  transform: translate(-2px,-2px);
+  box-shadow: 6px 6px 0 rgba(180,130,30,0.4);
+  border-color: var(--gold);
+}
+
+.feature-icon {
+  width: 40px; height: 40px;
+  margin: 0 auto 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-label {
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+  display: block;
+  letter-spacing: 1px;
+}
+
+.feature-desc {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+.who-box {
+  max-width: 680px;
+  margin: 3rem auto 0;
+  background: var(--panel);
+  border: 2px solid var(--gold-dim);
+  padding: 1.75rem 2rem;
+  box-shadow: 4px 4px 0 rgba(180,130,30,0.15);
+}
+
+.who-box p {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 0.75rem;
+}
+
+.who-box p:last-child { margin-bottom: 0; }
+.who-box strong { color: var(--gold); }
+
+.tag-section-title {
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  color: var(--gold);
+  text-align: center;
+  margin: 3rem 0 1.25rem;
+  letter-spacing: 1px;
+}
+
+.tag-row { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+
+.tag {
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  background: var(--black);
+  border: 2px solid var(--gold-dim);
+  color: var(--gold-dim);
+  padding: 6px 10px;
+  letter-spacing: 1px;
+  cursor: default;
+  transition: background 0.1s, color 0.1s, border-color 0.1s;
+}
+
+.tag:hover { background: var(--gold); color: var(--black); border-color: var(--gold); }
+
+.tag-red { border-color: var(--red-dark); color: var(--red); }
+.tag-red:hover { background: var(--red); color: var(--white); border-color: var(--red); }
+
+.tag-note {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1rem;
+}
